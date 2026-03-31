@@ -1,0 +1,14 @@
+__pycache__/
+build/
+*.egg-info/
+dist/
+.tox/
+.vscode/
+.DS_Store
+.python-version
+*.csv
+*.xlsx
+*.c
+*.so
+*.pyc
+.idea/
